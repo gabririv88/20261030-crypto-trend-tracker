@@ -1,6 +1,6 @@
 # Weekly trend review 2026-W49
 
-- Week ends: 2026-12-04 (UTC), report built 2026-12-05T08:07:46Z
+- Week ends: 2026-12-04 (UTC), report built 2026-12-05T20:44:32Z
 - Live tracking since 2026-10-29: **36 days**, 20 coins
 - Evidence level: **too short: results are mostly noise**
 
@@ -28,9 +28,9 @@ Last-7-day figures come from the same rules on the same prices; before the track
 
 ## System health
 
-- Runs in the last 7 days: 11 (expected 28 once running for a full week)
+- Runs in the last 7 days: 10 (expected 28 once running for a full week)
 - Download failures in this run: 0; coins without the last closed day: 0
 
 ## Flags
 
-- Only 11 runs in 7 days. Check the GitHub Actions tab.
+- Only 10 runs in 7 days. Check the GitHub Actions tab.
