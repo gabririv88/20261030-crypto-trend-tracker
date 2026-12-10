@@ -1,6 +1,6 @@
 # Weekly trend review 2026-W50
 
-- Week ends: 2026-12-09 (UTC), report built 2026-12-10T03:24:16Z
+- Week ends: 2026-12-09 (UTC), report built 2026-12-10T23:13:54Z
 - Live tracking since 2026-10-29: **41 days**, 20 coins
 - Evidence level: **too short: results are mostly noise**
 
