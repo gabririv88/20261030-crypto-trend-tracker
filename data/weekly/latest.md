@@ -1,6 +1,6 @@
 # Weekly trend review 2026-W51
 
-- Week ends: 2026-12-18 (UTC), report built 2026-12-19T12:36:06Z
+- Week ends: 2026-12-18 (UTC), report built 2026-12-19T21:31:37Z
 - Live tracking since 2026-10-29: **50 days**, 20 coins
 - Evidence level: **too short: results are mostly noise**
 
@@ -28,10 +28,10 @@ Last-7-day figures come from the same rules on the same prices; before the track
 
 ## System health
 
-- Runs in the last 7 days: 14 (expected 28 once running for a full week)
+- Runs in the last 7 days: 15 (expected 28 once running for a full week)
 - Download failures in this run: 0; coins without the last closed day: 0
 
 ## Flags
 
-- Only 14 runs in 7 days. Check the GitHub Actions tab.
+- Only 15 runs in 7 days. Check the GitHub Actions tab.
 - Median execution gap is above 0.25%: real costs may be higher than assumed.
