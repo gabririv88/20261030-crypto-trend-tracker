@@ -414,3 +414,5 @@ signal_day,coin,model,weight_from,weight_to,close_price,fee_usd
 2026-12-22,SOL,sma_blend,0.000,0.100,60.33,0.1358
 2026-12-22,SUI,sma_blend,0.000,0.100,0.577,0.1358
 2026-12-22,XRP,sma_blend,0.000,0.100,0.7787,0.1368
+2026-12-23,AERO,donchian_ens,0.375,0.250,0.37944,0.1482
+2026-12-23,LINK,donchian_ens,0.250,0.125,7.709,0.1713
