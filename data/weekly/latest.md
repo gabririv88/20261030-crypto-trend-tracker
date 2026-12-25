@@ -1,30 +1,30 @@
 # Weekly trend review 2026-W52
 
-- Week ends: 2026-12-23 (UTC), report built 2026-12-24T23:07:27Z
-- Live tracking since 2026-10-29: **55 days**, 20 coins
+- Week ends: 2026-12-24 (UTC), report built 2026-12-25T06:36:09Z
+- Live tracking since 2026-10-29: **56 days**, 20 coins
 - Evidence level: **too short: results are mostly noise**
 
 ## Models
 
 | Model | Last 7 days | vs hold | Since start | Max drawdown | Invested now | Trades this week |
 |---|---|---|---|---|---|---|
-| hold | +9.4% |  | -26.9% | -38.7% | 100% |  |
-| sma_50 | +3.1% | -6.3 pp | -0.3% | -4.5% | 15% | 1 |
-| sma_100 | +1.6% | -7.8 pp | -9.2% | -13.0% | 10% | 1 |
-| sma_blend | +3.0% | -6.4 pp | -5.0% | -9.2% | 22% | 41 |
-| donchian_ens | +0.2% | -9.2 pp | -1.9% | -2.7% | 14% | 33 |
+| hold | +8.4% |  | -24.1% | -38.7% | 100% |  |
+| sma_50 | +4.1% | -4.4 pp | +1.1% | -4.5% | 15% | 1 |
+| sma_100 | +2.5% | -5.9 pp | -8.1% | -13.0% | 10% | 1 |
+| sma_blend | +4.0% | -4.4 pp | -3.5% | -9.2% | 26% | 42 |
+| donchian_ens | +0.9% | -7.5 pp | -1.2% | -2.7% | 16% | 31 |
 
 Last-7-day figures come from the same rules on the same prices; before the tracking start date they are a replay, not live results.
 
 ## Market trend
 
 - Share of coins above their 50-day average: **15%**; above their 100-day average: **10%** (out of 20)
-- Average 7-day move across coins: +9.4% (median +6.9%)
-- BTC: 47,003 USD, 7-day +6.9%, below its 50-day and below its 100-day average
+- Average 7-day move across coins: +8.7% (median +5.4%)
+- BTC: 49,181 USD, 7-day +9.9%, below its 50-day and below its 100-day average
 
 ## Execution check (price seen vs close used)
 
-- 385 signals noticed within 12 h of the close; median adverse move +0.12%, 45% worse than 0.30% (the paper account assumes 0.05% slippage plus fees)
+- 393 signals noticed within 12 h of the close; median adverse move +0.16%, 46% worse than 0.30% (the paper account assumes 0.05% slippage plus fees)
 
 ## System health
 
