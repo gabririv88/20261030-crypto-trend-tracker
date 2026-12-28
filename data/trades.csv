@@ -436,3 +436,7 @@ signal_day,coin,model,weight_from,weight_to,close_price,fee_usd
 2026-12-26,LINK,sma_blend,0.200,0.100,7.815,0.1327
 2026-12-26,SUI,sma_blend,0.100,0.000,0.5698,0.1341
 2026-12-26,XRP,sma_blend,0.200,0.100,0.804,0.1331
+2026-12-27,ADA,sma_blend,0.100,0.000,0.12371,0.1313
+2026-12-27,BTC,sma_blend,0.100,0.200,49249.08,0.1328
+2026-12-27,LTC,donchian_ens,0.125,0.000,41.829,0.1758
+2026-12-27,QNT,sma_blend,0.200,0.100,116.34,0.1024
